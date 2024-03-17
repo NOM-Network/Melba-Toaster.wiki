@@ -4,7 +4,7 @@ Melba can sing! This document outlines how the song support works.
 
 ## Specification
 
-All the songs live in the `songs/` folder.
+All the songs live in the `dist/songs/` folder.
 Each song lives in its own folder, the name of the folder is its ID. Song consists of 4 files, all the files are required:
 
 - `config.cfg` - config file for the song
