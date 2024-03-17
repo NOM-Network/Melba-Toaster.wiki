@@ -1,1 +1,1 @@
-Welcome to the Melba-Toaster wiki!
+Check the sidebar for documentation.
