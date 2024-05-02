@@ -19,9 +19,10 @@ Each song lives in its own folder, the name of the folder is its ID. Song consis
 `song.cfg` contains the metadata for the song.
 
 ```ini
-id="i_cant_fix_you" ; unique song ID, the same as the folder name
-artist="The Living Tombstone" ; song artist
-name="I Can't Fix You" ; song name
+id="stay_with_me" ; unique song ID, the same as the folder name
+artist="Miki Matsubara" ; song artist; optional
+name="Mayonaka no Door / Stay With Me" ; song name
+short_name="Stay With Me" ; short name for Control Panel; optional
 wait_time=13.83 ; time for the song name fading in on the screen
 mute_voice=1 ; mute the voice track (if you have `song.mp3` fully mixed); optional
 reverb=0 ; enabled reverb on the voice track; optional
