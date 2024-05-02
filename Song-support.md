@@ -23,8 +23,8 @@ id="i_cant_fix_you" ; unique song ID, the same as the folder name
 artist="The Living Tombstone" ; song artist
 name="I Can't Fix You" ; song name
 wait_time=13.83 ; time for the song name fading in on the screen
-mute_voice=1 ; mute the voice track (if you have `song.mp3` fully mixed)
-reverb=0 ; enabled reverb on the voice track
+mute_voice=1 ; mute the voice track (if you have `song.mp3` fully mixed); optional
+reverb=0 ; enabled reverb on the voice track; optional
 ```
 
 ## Subtitles
