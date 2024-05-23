@@ -43,7 +43,7 @@ Toaster is in control of the intro sequence:
 - Follows the countdown
 - When timer hits 5 seconds, lowers the volume of the MUSIC channel to 50% 
 - When timer hits 0 seconds, switches to Main scene and plays the intro animation
-- When the sequence scene is over, unpauses Melba
+- When the animation is over, unpauses Melba
 
 ***
 
