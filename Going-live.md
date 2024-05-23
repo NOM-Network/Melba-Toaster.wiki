@@ -34,7 +34,7 @@ Release folder contents:
 
 ## Going live
 1. In Toaster, make sure that "OBS" and "Backend" buttons are green (connected).
-2. In Toaster, set "Model Position" to "intro".
+2. In Toaster, set "Model Position" dropdown to "intro".
 3. (optional) In Toaster, make sure you have songs.
 3. In OBS, hit "Start Streaming"
 4. In OBS, hit "Start timer" in the Countdown Timer dock. 
