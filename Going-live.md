@@ -13,7 +13,7 @@ Requirements:
 
 Release folder contents:
 * `config` - configuration folder
-** `prod.cfg.example` - example configuration
+    * `prod.cfg.example` - example configuration
 * `songs` - songs folder
 * `libgd_cubism.windows.release.x86_64.dll` - GDCubism library
 * `run.ps1.example` - PowerShell script, used to automate the launch process
