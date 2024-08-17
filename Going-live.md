@@ -6,8 +6,8 @@
 > This page describes the default streaming configuration (as it works right now).
 
 Requirements:
-- OBS x64 v30 or higher (we're using Enhanced Broadcast Beta), with the [Scene Collection Manager](https://obsproject.com/forum/resources/scene-collection-manager.1434/) and [Countdown Timer](https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/) plugins installed.
-- PotPlayer (music player, for streaming music from YouTube)
+- OBS x64 v30 or higher, with the [Scene Collection Manager](https://obsproject.com/forum/resources/scene-collection-manager.1434/), [Countdown Timer](https://obsproject.com/forum/resources/ashmanix-countdown-timer.1610/), and [Spout2](https://obsproject.com/forum/resources/obs-spout-bi-directional-video-sharing-with-obs-studio-from-any-spout-program.1384/) plugins installed.
+- mpv (music player, for streaming music from YouTube)
 - Plane9 (music visualizer, in windowed mode)
 - Toaster (Live2D host, with console output)
 
@@ -36,13 +36,13 @@ Release folder contents:
 1. In Toaster, make sure that "OBS" and "Backend" buttons are green (connected).
 2. In Toaster, set "Model Position" dropdown to "intro".
 3. (optional) In Toaster, make sure you have songs.
-3. In OBS, hit "Start Streaming"
-4. In OBS, hit "Start timer" in the Countdown Timer dock. 
+5. In OBS, hit "Start Streaming"
+6. In OBS, hit "Start timer" in the Countdown Timer dock. 
 
 Toaster is in control of the intro sequence:
 - Follows the countdown
 - When timer hits 5 seconds, lowers the volume of the MUSIC channel to 50% 
-- When timer hits 0 seconds, switches to Main scene and plays the intro animation
+- When timer hits 0 seconds, switches to Main scene
 - When the animation is over, unpauses Melba
 
 ***
