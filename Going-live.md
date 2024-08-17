@@ -1,6 +1,6 @@
 > [!NOTE]  
 > 
-> Due to issues with Live2D plugin (memory leaks in the editor), it is recommended to use the exported version of this project for livestreams. You can use the release version (by following this page) or build it by yourself (at the end of the page).
+> Due to high memory consumption, it is recommended to use exported version of this project for livestreams. You can use release version (by following this page) or build it by yourself (at the end of the page).
 > The rest of the page is applicable to both configurations.
 >
 > This page describes the default streaming configuration (as it works right now).
